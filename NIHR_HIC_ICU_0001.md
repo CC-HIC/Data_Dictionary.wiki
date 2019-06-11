@@ -1,21 +1,21 @@
-NIHR\_HIC\_ICU\_0001
+# NIHR\_HIC\_ICU\_0001
 
-Full Name
+## Full Name
 Local Patient Administration System Number
 
-Abbreviated Name
+## Abbreviated Name
 PAS Number
 
-Datatype
+## Datatype
 String
 
-Appears in bundle
+## Appears in bundle
 Core
 
-Minimum/Maximum number of occurances per patient
+## Minimum/Maximum number of occurrences per patient
 1/1
 
-Standardised Ontology
+## Standardised Ontology
 [3005526][1] (LOINC)
 
 
