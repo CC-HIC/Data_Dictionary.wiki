@@ -1,3 +1,22 @@
-NIHR_HIC_ICU_0001
+NIHR\_HIC\_ICU\_0001
 
-3005526	LOINC	PAS number	PAS number	string			0	1d	string_1d	NA	NA	NA	
+Full Name
+Local Patient Administration System Number
+
+Abbreviated Name
+PAS Number
+
+Datatype
+String
+
+Appears in bundle
+Core
+
+Minimum/Maximum number of occurances per patient
+1/1
+
+Standardised Ontology
+[3005526][1] (LOINC)
+
+
+[1]:	http://athena.ohdsi.org/search-terms/terms/3005526
