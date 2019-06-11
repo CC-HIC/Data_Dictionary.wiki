@@ -7,17 +7,19 @@ PAS Number
 ## Detailed Description
 The internal hospital identifier provided to patients. This differs between sites and so must be represented as a string value. If this has a checksum or other validation procedure, please supply this and we will incorporate this validation check centrally
 
-## Datatype
-String
+## Features
+| feature              | description |
+|-------------------------|---------|---------|
+| dimensionality | 1d |
+| datatype | string |
+| included in bundle | core |
+| standardised ontology | [3005526][1] (LOINC) |
 
-## Appears in bundle
-Core
-
-## Minimum/Maximum number of occurrences per patient
-1/1
-
-## Standardised Ontology
-[3005526][1] (LOINC)
+## Constraints
+| constraint              | minimum | maximum |
+|-------------------------|---------|---------|
+| occurrences per patient | 1       | 1     |
+| possible range          | NA       | NA     |
 
 ## Examples
 N12345
