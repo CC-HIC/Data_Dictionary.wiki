@@ -9,7 +9,7 @@ The number of heart beats recorded over one minute.
 
 ## Features
 | feature              | description |
-|-------------------------|---------|---------|
+|-------------------------|---------|
 | dimensionality | 2d |
 | datatype | integer |
 | included in bundle | cardiac |

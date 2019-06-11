@@ -9,7 +9,7 @@ The internal hospital identifier provided to patients. This differs between site
 
 ## Features
 | feature              | description |
-|-------------------------|---------|---------|
+|-------------------------|---------|
 | dimensionality | 1d |
 | datatype | string |
 | included in bundle | core |
