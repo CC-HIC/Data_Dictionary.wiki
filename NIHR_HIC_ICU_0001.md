@@ -21,14 +21,9 @@ Core
 
 ## Examples
 N12345
+
 808-444-523
+
 L5401X
-
-Or maybe like this:
-
-| CC-HIC code |NIHR\_HIC\_ICU\_0001|
-| Full Name | Local Patient Administration System Number |
-|   |   |
-|   |   | 
 
 [1]:	http://athena.ohdsi.org/search-terms/terms/3005526
