@@ -17,10 +17,10 @@ Integer
 Cardiac
 
 ## Constraints
-| constraint | minimum | maximum | 
-| -------|——-|———| 
-| occurrences per patients | 0 | Inf |
-| range | 0 | 300
+| constraint              | minimum | maximum |
+|-------------------------|---------|---------|
+| occurrences per patient | 0       | Inf     |
+| possible range          | 0       | 300     |
 
 ## Standardised Ontology
 [ 3027018 ][1] (LOINC)
